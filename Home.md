@@ -41,5 +41,4 @@ Style Guide:
 * use TODO's, but make sure you get to em
 * use meaningful git commits (basic message up top, followed by more detailed summary)
 * stick to git flow best practices
-
-* arguments: necessary stuff first (in some sort of logical order), 
+* arguments: necessary stuff first (in some sort of logical order), optional stuff later
